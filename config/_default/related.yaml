@@ -1,0 +1,9 @@
+# 文章页「相关文章推荐」（themes/hugo-theme-stack/demo/config/_default/related.toml）
+includeNewer: true
+threshold: 60
+toLower: false
+indices:
+  - name: tags
+    weight: 100
+  - name: categories
+    weight: 200

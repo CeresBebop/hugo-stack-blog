@@ -1,0 +1,114 @@
+# ============================================================
+# 主题参数 —— 全部字段核对自 themes/hugo-theme-stack v4.0.4：
+#   config/_default/params.toml（默认值）
+#   demo/config/_default/params.toml（示例用法）
+# 未使用任何 v3 废弃字段（defaultImage / featuredImageField /
+# opengraph.local / imageProcessing.cover.enabled 等）。
+# ============================================================
+mainSections:
+  - posts
+rssFullContent: true
+SortBy: default                # default | lastmod
+
+footer:
+  since: 2026
+  customText: ""
+
+dateFormat:
+  published: ":date_full"
+  lastUpdated: ":date_full"
+
+sidebar:
+  compact: false
+  avatar: ""                   # 占位：把头像放到 assets/img/avatar.png 后填 "img/avatar.png"
+  emoji: "✏️"
+  subtitle: "记录技术、思考与生活的点滴"
+
+article:
+  headingAnchor: true
+  math: false                  # 默认关闭；单篇文章用 frontmatter math: true 按需开启
+  toc: true
+  readingTime: true
+  list:
+    showTags: true
+  license:
+    enabled: true
+    default: "Licensed under [CC BY-NC-SA 4.0](https://creativecommons.org/licenses/by-nc-sa/4.0/)"
+
+  # Stack v4 原生 Mermaid（检测到 mermaid 代码块时才加载，自动适配亮/暗模式）
+  mermaid:
+    look: classic              # classic | handDrawn
+    lightTheme: default
+    darkTheme: dark
+    securityLevel: strict
+    htmlLabels: true
+    transparentBackground: false
+
+  alertIcon:
+    note: "📝"
+    tip: "💡"
+    important: "📌"
+    warning: "⚠️"
+    caution: "🚨"
+
+widgets:
+  homepage:
+    - type: search
+    - type: archives
+      params:
+        limit: 5
+    - type: categories
+      params:
+        limit: 10
+    - type: tag-cloud
+      params:
+        limit: 10
+  page:
+    - type: toc
+
+opengraph:
+  twitter:
+    site: ""                   # 若有 Twitter/X 账号，填 "@username"
+    card: summary_large_image
+
+colorScheme:
+  toggle: true
+  default: auto
+
+imageProcessing:
+  autoOrient: false
+  external:
+    timeout: "5s"
+  content:
+    widths:
+      - 800
+      - 1600
+      - 2400
+    enabled: true
+  thumbnail:
+    enabled: true
+
+cookies:
+  enabled: false
+  showSettings: true
+  categories:
+    analytics: true
+    functional: true
+
+comments:
+  enabled: false               # 填好下方 giscus 信息后改为 true
+  provider: giscus
+  giscus:
+    repo: ""                   # 占位：owner/repo，例如 CeresBebop/blog-comments
+    repoID: ""                 # 占位：giscus 生成的 repository ID
+    category: ""               # 占位：Discussion 分类名
+    categoryID: ""             # 占位：giscus 生成的 category ID
+    mapping: title
+    lightTheme: light
+    darkTheme: dark_dimmed
+    reactionsEnabled: 1
+    emitMetadata: 0
+    inputPosition: top
+    lang: zh-CN
+    strict: 0
+    loading: lazy

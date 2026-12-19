@@ -1,0 +1,10 @@
+/* 自定义 SCSS —— 主题 style.scss 最后 @import "custom.scss"，
+   因此这里可以覆盖主题变量，无需修改 themes/ 下任何文件。 */
+
+:root {
+    /* 现代中文无衬线字体回退栈 */
+    --base-font-family: "PingFang SC", "Noto Sans SC", "Microsoft YaHei", var(--sys-font-family), sans-serif;
+
+    /* 舒适的中文正文行高（主题默认 1.85） */
+    --article-line-height: 1.9;
+}

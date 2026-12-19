@@ -1,0 +1,30 @@
+# ============================================================
+# 基础配置 —— Hugo extended 必需（SCSS 由 dartsass 转译）
+# 字段依据：themes/hugo-theme-stack/demo/config/_default/hugo.toml
+# ============================================================
+baseURL: "https://blog.example.com/"
+title: "Ceres's Notes"
+languageCode: zh-cn
+defaultContentLanguage: zh-cn
+hasCJKLanguage: true          # 修正中文字数与阅读时间统计
+
+# 通过 git submodule 引入主题（themes/hugo-theme-stack，检出 v4.0.4）
+theme: hugo-theme-stack
+
+summaryLength: 120
+enableRobotsTXT: true
+enableGitInfo: false
+
+# Stack v4 使用 [pagination].pagerSize（旧版 paginate 已废弃）
+pagination:
+  pagerSize: 8
+
+# 说明：Stack v4 的原生 JSON 搜索不再依赖 outputs.home=JSON。
+# 主题布局为 themes/hugo-theme-stack/layouts/page/search.json，
+# 由 content/page/search/index.md 的 frontmatter `outputs: [html, json]` 触发，
+# 生成 /search/index.json，搜索页 JS 通过 data-json 属性读取。
+# 故此处仅保留 home 的 HTML/RSS，避免 Hugo 因缺少 home.json 布局而报错。
+outputs:
+  home:
+    - HTML
+    - RSS

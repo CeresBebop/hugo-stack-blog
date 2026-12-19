@@ -1,0 +1,14 @@
+{{- /* 覆盖主题的空白 partial：补充 noindex 与统计占位 */ -}}
+{{- if .Params.robotsNoIndex -}}
+<meta name="robots" content="noindex, nofollow">
+{{- end -}}
+
+<!--
+  统计占位：按需取消注释其一并填入自己的 ID。
+
+  Cloudflare Web Analytics:
+  <script defer src="https://static.cloudflareinsights.com/beacon.min.js" data-cf-beacon='{"token": "YOUR_TOKEN"}'></script>
+
+  Umami:
+  <script defer src="https://YOUR_UMAMI_HOST/umami.js" data-website-id="YOUR_SITE_ID"></script>
+-->

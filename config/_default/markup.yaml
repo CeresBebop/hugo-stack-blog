@@ -1,0 +1,27 @@
+# 依据 themes/hugo-theme-stack/demo/config/_default/markup.toml
+goldmark:
+  extensions:
+    passthrough:
+      enable: true             # 支持 $$...$$ / \(...\) 数学定界符
+      delimiters:
+        block:
+          - ["\\[", "\\]"]
+          - ["$$", "$$"]
+        inline:
+          - ["\\(", "\\)"]
+  renderer:
+    unsafe: true               # 允许 Markdown 内嵌 <details>、<kbd> 等少量 HTML
+
+tableOfContents:
+  endLevel: 4
+  ordered: true
+  startLevel: 2
+
+highlight:
+  noClasses: false             # 使用 Hugo 内置 Chroma class，配合 Stack 亮/暗配色
+  codeFences: true
+  guessSyntax: true
+  lineNoStart: 1
+  lineNos: true
+  lineNumbersInTable: true
+  tabWidth: 4

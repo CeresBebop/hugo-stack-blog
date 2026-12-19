@@ -1,0 +1,3 @@
+# 文章使用 Page Bundle：content/posts/<文章名>/index.md
+posts: /posts/:slug/
+page: /:slug/
